@@ -1,0 +1,7 @@
+public class CreditPayment implements PaymentMethod {
+    @Override
+    public void pay(double amount) {
+        System.out.println("Successfully paid $" + amount + " using Credit Card.");
+    }
+
+}
